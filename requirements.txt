@@ -1,0 +1,17 @@
+
+streamlit
+pypdf
+scikit-learn
+pandas
+
+streamlit
+pypdf
+scikit-learn
+pandas
+fastapi
+uvicorn[standard]
+google-genai
+python-dotenv
+
+sentence-transformers
+faiss-cpu
